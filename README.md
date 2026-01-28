@@ -1,0 +1,2 @@
+# LatihanGitHub
+latihanGitHub dasar
